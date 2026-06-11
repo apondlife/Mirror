@@ -7,6 +7,7 @@ using UnityEngine.Serialization;
 
 #if UNITY_EDITOR
 using UnityEditor;
+using UnityEditor.Build;
 
 #if UNITY_2021_2_OR_NEWER
 using UnityEditor.SceneManagement;
@@ -1583,7 +1584,7 @@ namespace Mirror
                 // otherwise rebuild so the owner sees their NI without further delays
                 NetworkServer.RebuildObservers(this, false);
             }
-            
+
             return true;
         }
 
